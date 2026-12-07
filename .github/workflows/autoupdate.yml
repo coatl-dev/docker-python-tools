@@ -15,7 +15,7 @@ jobs:
           token: ${{ secrets.COATL_BOT_GH_TOKEN }}
 
       - name: Upgrade build/2.7/requirements.txt
-        uses: coatl-dev/actions/pip-compile-upgrade@c339f0299e21b3b28b42414e3ea474d33468713c # v7.1.5
+        uses: coatl-dev/actions/pip-compile-upgrade@b3c36c73dc16c5ef69450c65c576ec21732ccc78 # v7.1.7
         with:
           path: requirements.txt
           working-directory: build/2.7
@@ -28,7 +28,7 @@ jobs:
           working-directory: build/3.12
 
       - name: Upgrade pip-tools/2.7/requirements.txt
-        uses: coatl-dev/actions/pip-compile-upgrade@c339f0299e21b3b28b42414e3ea474d33468713c # v7.1.5
+        uses: coatl-dev/actions/pip-compile-upgrade@b3c36c73dc16c5ef69450c65c576ec21732ccc78 # v7.1.7
         with:
           path: requirements.txt
           working-directory: pip-tools/2.7
