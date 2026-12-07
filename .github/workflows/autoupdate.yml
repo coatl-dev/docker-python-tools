@@ -35,7 +35,7 @@ jobs:
 
       - name: Detect changes
         id: git-diff
-        uses: coatl-dev/actions/simple-git-diff@c339f0299e21b3b28b42414e3ea474d33468713c # v7.1.5
+        uses: coatl-dev/actions/simple-git-diff@b3c36c73dc16c5ef69450c65c576ec21732ccc78 # v7.1.7
 
       - name: Import GPG key
         if: ${{ steps.git-diff.outputs.diff == 'true' }}
