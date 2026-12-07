@@ -5,6 +5,10 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+        coatl-dev-actions:
+          patterns:
+            - "coatl-dev/actions/*"
     labels: ["dependencies"]
     commit-message:
       prefix: "ci"
